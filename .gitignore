@@ -1,0 +1,9 @@
+results/
+.triton_cache/
+__pycache__/
+*.pyc
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+mixscope_jetson_results_*.tar.gz
+partial.tar.gz
