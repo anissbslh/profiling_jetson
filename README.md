@@ -35,9 +35,6 @@
 - `bash setup/02_env.sh 2>&1 | tee results/setup_env.log`
 - It should print a torch line ending in `OK`, then one line per package.
 - If it stops with "torch does not run", see Troubleshooting below.
-- Optional, several hours: `bash setup/02b_flash_attn.sh`
-  - If it ends with `flash_attn OK`, run `export MIXSCOPE_ATTN=fa2` before step 6.
-  - Otherwise skip it. The default backend is fine.
 
 ## 5. Check that everything works (5–15 min)
 
@@ -46,7 +43,7 @@
 - The last lines list the mixers that work and the checks that failed.
 - If anything failed, send `results/check_env.log` and `results/jetson_capabilities.json` before continuing.
 
-## 6. Run all experiments (2–3 days)
+## 6. Run all experiments
 
 - `tmux new -s mix`
 - `source ~/venvs/mixscope/bin/activate`
