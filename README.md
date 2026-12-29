@@ -12,7 +12,7 @@
 
 ## 1. Get the code
 
-- `git clone <repo-url> ~/mixscope && cd ~/mixscope`
+- `git clone [<repo-url>](https://github.com/anissbslh/profiling_jetson) ~/mixscope && cd ~/mixscope`
 
 ## 2. Identify the board (2 min)
 
